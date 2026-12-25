@@ -1,5 +1,22 @@
 [
   {
+    "id": "voice-20261225-building-a-human-agent-team-for-solo-founders",
+    "title": "Building a Human Agent Team for Solo Founders",
+    "description": "Welcome back to the podcast, recorded live from a desk in Panama during a heavy rainstorm. Today's episode focuses entirely on human agent teams, moving beyond basic tools, scripts, and autocomplete widgets to discuss real collaborative teams.\n\nTune in as we explore the reality of working alongside AI agents in a quiet workspace set against the sound of the tropical rain.",
+    "audioBytes": 4919424,
+    "durationSec": 307,
+    "chapters": [
+      {
+        "time": "0:00",
+        "title": "Introduction to Human Agent Teams"
+      }
+    ],
+    "blogUrl": "https://aideazz.xyz/blog/why-managing-ai-agents-feels-like-running-a-startup",
+    "source": "ai",
+    "audioUrl": "https://podcast.aideazz.xyz/audio/voice-20261225-building-a-human-agent-team-for-solo-founders.mp3",
+    "pubDate": "Fri, 25 Dec 2026 11:13:41 GMT"
+  },
+  {
     "id": "voice-20261030-evolving-ai-agents-beyond-generic-bots",
     "title": "Evolving AI agents beyond generic bots",
     "description": "The episode opens with a single question about the feasibility of AI agents that go beyond generic bot behavior—agents that can truly evolve, learn, and retain information in real time. The host, Elena Revicheva, frames the discussion around whether such capabilities are merely theoretical or can be realized in practice.\n\nGiven the limited content, the conversation centers on the conceptual challenges of moving from static, scripted AI to dynamic, memory-enabled systems, and hints at the broader implications for AI product development and user experience.",
